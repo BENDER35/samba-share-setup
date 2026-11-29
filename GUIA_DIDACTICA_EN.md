@@ -1,0 +1,64 @@
+# Didactic guide: samba-share-setup.sh
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `samba-share-setup.sh` step by step, understand each option and verify the result.
+
+## Before you start
+
+Audita, instala y configura Samba para compartir archivos e impresoras entre Linux y Windows en Ubuntu/Debian. Audit, install, and configure Samba to share files and printers between Linux and Windows on Ubuntu/Debian.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/samba-share-setup.git
+cd samba-share-setup
+chmod +x samba-share-setup.sh
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./samba-share-setup.sh --help
+```
+
+## Step 3. Run a real case
+
+```bash
+chmod +x samba-share-setup.sh
+./samba-share-setup.sh --check
+sudo ./samba-share-setup.sh
+sudo ./samba-share-setup.sh --yes --printer --folder /srv/compartido
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x samba-share-setup.sh` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: Audita, instala y configura Samba para compartir archivos e impresoras entre Linux y Windows en Ubuntu/Debian. Audit, install, and configure Samba to share files and printers between Linux and Windows on Ubuntu/Debian..
