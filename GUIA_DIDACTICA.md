@@ -62,3 +62,9 @@ sudo ./samba-share-setup.sh --yes --printer --folder /srv/compartido
 - **dry-run**: simulación que no modifica nada.
 
 Para más contexto: Audita, instala y configura Samba para compartir archivos e impresoras entre Linux y Windows en Ubuntu/Debian. Audit, install, and configure Samba to share files and printers between Linux and Windows on Ubuntu/Debian..
+
+## Apéndice: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaja desde la distro Ubuntu.
+2. Para sincronizar espejos desde PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta el `.ps1` correspondiente en `scripts/`.
+3. Comprueba el resultado con `git status` y con `git ls-remote` en ambas plataformas.
